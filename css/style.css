@@ -365,6 +365,7 @@ section {
 
 .about-text p {
     margin-bottom: 1rem;
+    text-align: justify;
 }
 
 /* Practice Areas */
